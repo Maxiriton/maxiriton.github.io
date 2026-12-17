@@ -18,20 +18,9 @@
     background-size: 100% 1px;
 }
 
-/* sélecteur de langue (FR / EN) : plus petit et un peu à l'écart des rubriques */
+/* sélecteur de langue (FR / EN) : même style que les rubriques, en italique */
 .nav-link.lang-switch {
-    font-size: .8em;
-    letter-spacing: .08em;
-    margin-left: .75rem;
-    opacity: .75;
-    transition: background-size .3s, background-position 0s .3s, opacity .3s;
-}
-.nav-link.lang-switch:hover,
-.nav-link.lang-switch:focus-visible {
-    opacity: 1;
-}
-@media (max-width: 575.98px) {
-    .nav-link.lang-switch { margin-left: 0; }
+    font-style: italic;
 }
 
 
@@ -1000,7 +989,6 @@ img {
         padding: .4rem .35rem;
         font-size: .9rem;
     }
-    .nav-pills .nav-link.lang-switch { font-size: .75rem; padding-right: 0; }
 }
 @media (max-width: 359.98px) {
     .nav-pills .nav-link { padding: .4rem .25rem; font-size: .82rem; }

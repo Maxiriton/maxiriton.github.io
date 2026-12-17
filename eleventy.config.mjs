@@ -19,7 +19,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addGlobalData("permalink", "{{ page.filePathStem }}.html");
   // Date d'une page = date de son dernier commit (sert au <lastmod> du sitemap)
   eleventyConfig.addGlobalData("date", "git Last Modified");
-  eleventyConfig.addGlobalData("site", { url: SITE_URL, cssVersion: "2026-12-17c" });
+  eleventyConfig.addGlobalData("site", { url: SITE_URL, cssVersion: "2026-12-17d" });
 
   // --- Langues -------------------------------------------------------------
   // Retire /en du début d'une adresse : on obtient l'adresse française.
