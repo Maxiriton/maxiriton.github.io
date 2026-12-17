@@ -1,0 +1,81 @@
+---
+lang: "fr"
+title: "Clann – Arise : visualizer 3D Blender et Cycles | Henri Hebeisen"
+description: "Clann – Arise : visualizer musical réalisé avec Blender et Cycles. Animation, shading et rendu par Henri Hebeisen, directeur technique et artiste 3D."
+author: "Henri Hebeisen"
+ogType: "video.other"
+ogTitle: "Clann – Arise | Visualizer 3D Blender & Cycles"
+ogDescription: "Visualizer pour le morceau Arise du groupe Clann. Animation, shading et rendu avec Blender et Cycles."
+ogImage: "https://i.ytimg.com/vi/gfJyKq7zhhA/maxresdefault.jpg"
+---
+{% extends "base.njk" %}
+{% block head %}
+    <!-- Données structurées (SEO vidéo) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        "name": "Clann – Arise (Visualizer)",
+        "description": "Visualizer pour le morceau Arise du groupe Clann. Animation, shading et rendu réalisés avec Blender et Cycles par Henri Hebeisen.",
+        "thumbnailUrl": "https://i.ytimg.com/vi/gfJyKq7zhhA/maxresdefault.jpg",
+        "embedUrl": "https://www.youtube.com/embed/gfJyKq7zhhA",
+        "contentUrl": "https://www.youtube.com/watch?v=gfJyKq7zhhA",
+        "uploadDate": "2023-08-25",
+        "author": { "@type": "Person", "name": "Henri Hebeisen", "url": "https://www.henri-hebeisen.com" }
+    }
+    </script>
+{% endblock %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/projets.html" class="back-link">← Projets</a> · Visualizer musical · 2023</p>
+            <h1 id="titre">Clann — Arise</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="1920" height="1080" src="/img/projects/arise.jpg" alt="Image du visualizer Clann – Arise, rendue avec Cycles.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="Le projet">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Artiste</dt><dd>Clann</dd></div>
+                <div><dt>Morceau</dt><dd>Arise</dd></div>
+                <div><dt>Rôle</dt><dd>Animation, shading, rendu</dd></div>
+                <div><dt>Outils</dt><dd>Blender, Cycles</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>Un visualizer pour le morceau Arise du groupe Clann. J'ai pris en charge toute la chaîne 3D : mise en mouvement de la scène, création des matériaux et de l'ambiance, puis rendu final avec Cycles.</p>
+        </section>
+
+        <!-- Le visualizer -->
+        <div class="project-media" data-reveal-group>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/gfJyKq7zhhA" title="Clann – Arise (Visualizer) – animation, shading et rendu Blender / Cycles" loading="lazy"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Images du visualizer -->
+        <div class="project-gallery" data-reveal-group>
+            <img width="1920" height="1080" class="is-wide" src="/img/projects/arise/sculpt_02.jpg" loading="lazy"
+                alt="Rendu Cycles du visualizer Clann – Arise, scène 1.">
+            <img width="1920" height="1080" class="is-wide" src="/img/projects/arise/sculpt_03.jpg" loading="lazy"
+                alt="Rendu Cycles du visualizer Clann – Arise, scène 2.">
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Projet suivant">
+            <a class="case" href="/work/encounter.html">
+                <img width="1280" height="720" src="/img/projects/encounter/encounter-cover.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Projet suivant</span>
+                    <strong>The Encounter</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">Voir le projet →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

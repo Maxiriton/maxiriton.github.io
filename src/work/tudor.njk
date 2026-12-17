@@ -1,0 +1,93 @@
+---
+lang: "fr"
+title: "Tudor Heritage Ranger – Modélisation 3D de montre avec Blender | Henri Hebeisen"
+description: "Remodélisation fidèle de la montre Tudor Heritage Ranger avec Blender : modélisation, dépliage UV, texturing Substance Painter, shading et rig d'animation."
+ogType: "article"
+ogTitle: "Tudor Heritage Ranger – Modélisation 3D de montre avec Blender"
+ogImage: "/img/projects/tudor/front-34.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/projets.html" class="back-link">← Projets</a> · Projet personnel · Horlogerie · 2025</p>
+            <h1 id="titre">Tudor — Heritage Ranger</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="2560" height="1440" src="/img/projects/tudor/side.jpg" alt="La montre Tudor Heritage Ranger vue de profil, couronne au premier plan, sur fond sombre.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="Le projet">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Type</dt><dd>Projet personnel</dd></div>
+                <div><dt>Modèle</dt><dd>Tudor Heritage Ranger</dd></div>
+                <div><dt>Rôle</dt><dd>Modélisation, texturing, lookdev, rig</dd></div>
+                <div><dt>Outils</dt><dd>Blender, Substance Painter</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>Après des années à travailler pour l'horlogerie de luxe à Genève sous accords de confidentialité, j'ai remodélisé la Heritage Ranger de Tudor pour montrer ce savoir-faire : fidélité maximale au modèle, finitions mises en valeur, et un rig pensé pour une courte animation de présentation.</p>
+        </section>
+
+        <!-- Galerie de rendus -->
+        <div class="project-gallery project-gallery--natural" data-reveal-group>
+            <img width="1920" height="2560" src="/img/projects/tudor/front-34.jpg" loading="lazy"
+                alt="La montre vue de trois quarts face : cadran noir, chiffres arabes, bracelet acier.">
+            <img width="2560" height="2560" src="/img/projects/tudor/back.jpg" loading="lazy"
+                alt="Le dos de la montre et son fond de boîte.">
+            <img width="2560" height="1077" class="is-wide" src="/img/projects/tudor/close_up_1.jpg" loading="lazy"
+                alt="Gros plan rasant sur le cadran : logo Tudor Genève, index et aiguilles.">
+            <img width="2560" height="1440" src="/img/projects/tudor/close_up_2.jpg" loading="lazy"
+                alt="Gros plan sur la couronne gravée de la rose Tudor et le flanc brossé de la boîte.">
+            <img width="2560" height="1440" src="/img/projects/tudor/closeup_bracelet.jpg" loading="lazy"
+                alt="Gros plan sur le fermoir du bracelet, gravé Tudor.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/bracelet.jpg" loading="lazy"
+                alt="Le bracelet acier vu de profil, fermoir ouvert.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/close_up_3.jpg" loading="lazy"
+                alt="Le cadran en contre-plongée : aiguille des secondes rouge et inscription Rotor Self-Winding.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/close_up_cadran.jpg" loading="lazy"
+                alt="Gros plan sur le cadran : chiffre 12, logo Tudor Genève et aiguilles.">
+            <img width="1920" height="2560" src="/img/projects/tudor/large.jpg" loading="lazy"
+                alt="La montre posée sur une surface claire, dans un rai de lumière.">
+            <img width="1920" height="2560" src="/img/projects/tudor/front.jpg" loading="lazy"
+                alt="La montre de face sur fond sombre, aiguille des secondes rouge.">
+        </div>
+
+        <!-- Focus -->
+        <section class="project-feature" aria-labelledby="making-titre">
+            <div class="project-feature-text" data-reveal-group>
+                <p class="eyebrow">Making-of</p>
+                <h2 id="making-titre">Tout modélisé à la main</h2>
+                <p>Sans accès aux plans CAO, chaque élément a été modélisé, déplié et texturé manuellement. Les textures ont été peintes dans Substance Painter et finalisées directement dans Blender.</p>
+                <p>Le projet a aussi été l'occasion de développer un rig dédié, assez robuste pour animer une courte présentation de la montre.</p>
+            </div>
+            <figure class="project-feature-media" data-reveal>
+                <video src="/videos/tudor.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Animation 3D de présentation de la montre Tudor"></video>
+            </figure>
+        </section>
+
+        <!-- Coulisses -->
+        <div class="project-gallery project-gallery--natural" data-reveal-group>
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/viewport.jpeg" loading="lazy"
+                alt="Le modèle 3D de la montre dans le viewport de Blender.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/wireframe.jpeg" loading="lazy"
+                alt="Vue filaire (wireframe) du modèle 3D de la montre.">
+            <img width="663" height="663" class="is-third" src="/img/projects/tudor/bts.JPG" loading="lazy"
+                alt="La scène de rendu dans Blender : caméra, lumières et montre.">
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Projet suivant">
+            <a class="case" href="/work/airbus-future-factory.html">
+                <img width="1919" height="1079" src="/img/projects/airbus_future_factory.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Projet suivant</span>
+                    <strong>Airbus — Inside the Future Factory</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">Voir le projet →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

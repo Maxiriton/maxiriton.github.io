@@ -1,0 +1,186 @@
+---
+lang: "fr"
+title: "Direction technique et consulting Blender | Henri Hebeisen"
+description: "Direction technique et consulting Blender pour studios et entreprises : pipeline de production, développement d'add-ons, Geometry Nodes, LookDev, audit et accompagnement d'équipe."
+ogTitle: "Direction technique et consulting Blender"
+ogDescription: "Pipeline, outils, Geometry Nodes, LookDev : un accompagnement technique issu de la production, pour studios et entreprises."
+ogImage: "/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg"
+---
+{% extends "base.njk" %}
+{% block head %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Direction technique et consulting Blender",
+        "serviceType": ["Pipeline de production 3D", "Développement d'add-ons Blender", "Geometry Nodes", "LookDev", "Audit technique"],
+        "provider": { "@id": "https://www.henri-hebeisen.com/#henri" },
+        "areaServed": ["FR", "CH", "BE"],
+        "availableLanguage": ["fr", "en"],
+        "url": "https://www.henri-hebeisen.com/prestations.html"
+      }
+    </script>
+{% endblock %}
+{% block main %}
+    <main>
+      <!-- Introduction -->
+      <section class="page-intro" aria-labelledby="titre" data-reveal-group>
+        <p class="eyebrow">Prestations</p>
+        <h1 id="titre">Direction technique et consulting Blender</h1>
+        <div class="page-intro-cols">
+          <p class="lead mb-0">Directeur technique du studio 3.0 à Angoulême et utilisateur de Blender depuis une quinzaine d'années,
+            j'accompagne studios et entreprises pour structurer, débloquer et faire avancer leurs projets 3D.</p>
+          <div>
+            <p class="mb-3">J'interviens ponctuellement sur un problème précis ou sur la durée d'une production, sur site ou à distance, en français ou en anglais.</p>
+            <a href="/contact.html" class="btn btn-dark btn-lg px-4">Parler de votre projet</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Les prestations en détail -->
+      <section class="services" aria-labelledby="services-titre">
+        <div class="services-intro" data-reveal>
+          <div>
+            <p class="eyebrow">Ce que je fais</p>
+            <h2 id="services-titre">Quatre façons de travailler ensemble</h2>
+          </div>
+          <p class="mb-0" style="color: var(--muted)">Chaque intervention part de vos contraintes de production : délais, équipe, outils existants.
+            L'objectif est toujours de vous laisser une solution que vos équipes maîtrisent.</p>
+        </div>
+
+        <div class="service-detail" data-reveal-group>
+          <article>
+            <span class="num">01</span>
+            <h3>Pipeline de production</h3>
+            <p>Mettre Blender au cœur d'une production, ou l'intégrer à un pipeline existant.</p>
+            <ul>
+              <li>Arborescence, conventions de nommage et gestion des versions</li>
+              <li>Échanges de fichiers entre départements et logiciels</li>
+              <li>Organisation des assets, des plans et du rendu</li>
+            </ul>
+          </article>
+          <article>
+            <span class="num">02</span>
+            <h3>Outils et add-ons</h3>
+            <p>Développer en Python les outils qui font gagner du temps à vos artistes.</p>
+            <ul>
+              <li>Add-ons et extensions Blender sur mesure</li>
+              <li>Automatisation des tâches répétitives</li>
+              <li>Outils d'export, de publication et de vérification</li>
+            </ul>
+          </article>
+          <article>
+            <span class="num">03</span>
+            <h3>Geometry Nodes et LookDev</h3>
+            <p>Concevoir des setups procéduraux et des matériaux prêts pour la production.</p>
+            <ul>
+              <li>Assets procéduraux et paramétrables</li>
+              <li>Shading et lookdev avec Eevee et Cycles</li>
+              <li>Optimisation des scènes lourdes et des temps de rendu</li>
+            </ul>
+          </article>
+          <article>
+            <span class="num">04</span>
+            <h3>Audit et accompagnement</h3>
+            <p>Prendre du recul sur vos méthodes, ou renforcer l'équipe au bon moment.</p>
+            <ul>
+              <li>Audit de workflows et de fichiers de production</li>
+              <li>Résolution d'un blocage technique</li>
+              <li>Encadrement d'équipe et direction technique en renfort</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. Preuves : projets où ces prestations ont été mises en œuvre -->
+      <section class="work" aria-labelledby="production-titre">
+        <div class="work-head" data-reveal>
+          <div>
+            <p class="eyebrow">En production</p>
+            <h2 id="production-titre">Quelques réalisations</h2>
+          </div>
+          <a href="/projets.html" class="link-arrow">Tous les projets →</a>
+        </div>
+        <div class="work-grid" data-reveal-group>
+          <article class="tile tile--wide">
+            <a href="/work/marchandise.html">
+              <div class="tile-media">
+                <img src="/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg" alt="" loading="lazy">
+              </div>
+              <div class="tile-caption">
+                <strong>La Plus Précieuse des Marchandises</strong>
+                <span class="eyebrow">Direction technique · Pipeline · Train en Geometry Nodes</span>
+              </div>
+            </a>
+          </article>
+          <article class="tile tile--7">
+            <a href="/work/airbus-future-factory.html">
+              <div class="tile-media">
+                <img src="/img/projects/airbus_future_factory.jpg" alt="" loading="lazy">
+              </div>
+              <div class="tile-caption">
+                <strong>Airbus — Inside the Future Factory</strong>
+                <span class="eyebrow">Pipeline · Outils · Shading · Rendu</span>
+              </div>
+            </a>
+          </article>
+          <article class="tile tile--5">
+            <a href="/work/tudor.html">
+              <div class="tile-media">
+                <img src="/img/projects/tudor.jpg" alt="" loading="lazy">
+              </div>
+              <div class="tile-caption">
+                <strong>Tudor — Heritage Ranger</strong>
+                <span class="eyebrow">Modélisation · LookDev</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Déroulement d'une mission -->
+      <section class="steps-section" aria-labelledby="methode-titre">
+        <p class="eyebrow">Méthode</p>
+        <h2 id="methode-titre" data-reveal>Comment se passe une mission</h2>
+        <ol class="steps" data-reveal-group>
+          <li>
+            <span class="num">01</span>
+            <h3>Échange</h3>
+            <p>Vous m'exposez votre projet ou votre blocage. On identifie ensemble le vrai besoin.</p>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <h3>Proposition</h3>
+            <p>Je vous envoie une proposition claire : périmètre, planning et devis.</p>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <h3>Intervention</h3>
+            <p>Je travaille avec vos équipes, sur site ou à distance, en documentant ce qui est mis en place.</p>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <h3>Transmission</h3>
+            <p>Vos équipes reprennent la main. Si besoin, une <a href="/formation.html">formation</a> complète l'intervention.</p>
+          </li>
+        </ol>
+
+        <figure class="quote quote--large" data-reveal>
+          <blockquote>
+            <p>« Son excellente connaissance technique de la 3D lui permet de résoudre avec brio les problématiques,
+              grâce à des solutions toujours ingénieuses et élégantes. »</p>
+          </blockquote>
+          <figcaption>Haute horlogerie, Genève — formation des équipes et consulting</figcaption>
+        </figure>
+      </section>
+
+      <!-- Appel à l'action -->
+      <div class="closing pt-0">
+        <section class="cta" aria-labelledby="contact-titre" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-titre">Un projet ? <a href="/contact.html">Parlons-en.</a></h2>
+          <p>Ou retrouvez-moi sur <a href="https://www.linkedin.com/in/henrihebeisen/">LinkedIn</a> et <a href="https://mastodon.social/@henrih" rel="me">Mastodon</a>.</p>
+        </section>
+      </div>
+    </main>
+{% endblock %}

@@ -1,0 +1,73 @@
+---
+lang: "en"
+title: "NRJ – Procedural 3D Animation | Henri Hebeisen"
+description: "Procedural animation for a 3D odyssey for NRJ: thousands of stars, one per programme, come together into a DNA structure. In collaboration with the CB3D studio."
+ogType: "article"
+ogTitle: "NRJ – Procedural 3D Animation"
+ogDescription: "Thousands of stars, one per programme, come together into a DNA structure: the procedural animation of a 3D odyssey for NRJ."
+ogImage: "/img/projects/nrj/nrj-07.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/en/projets.html" class="back-link">← Projects</a> · Brand film · 2015</p>
+            <h1 id="titre">NRJ</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="1920" height="1080" src="/img/projects/nrj/nrj-07.jpg"
+                alt="Thousands of connected, colourful molecules come together into a DNA double helix on a midnight-blue background.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="The project">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Client</dt><dd>NRJ</dd></div>
+                <div><dt>Studio</dt><dd><a href="https://cb3d.fr/portfolio/nrj">CB3D</a> — Corentin Béchet</dd></div>
+                <div><dt>Role</dt><dd>Procedural animation</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>A visual odyssey to convey the richness of NRJ's content: thousands of stars, one for each programme, gradually come together into a living DNA structure, a symbol of the brand's identity.</p>
+        </section>
+
+        <!-- Galerie : la progression de l'animation -->
+        <div class="project-gallery" data-reveal-group>
+            <img class="is-wide" width="1920" height="1080" src="/img/projects/nrj/nrj-01.jpg" loading="lazy"
+                alt="Start of the animation: small colourful molecules scattered through dark space.">
+            <img width="1920" height="1080" src="/img/projects/nrj/nrj-02.jpg" loading="lazy"
+                alt="The molecules begin to converge towards a central point.">
+            <img width="1920" height="1080" src="/img/projects/nrj/nrj-03.jpg" loading="lazy"
+                alt="The molecules form a spiral around a glowing core.">
+            <img class="is-wide" width="1920" height="1080" src="/img/projects/nrj/nrj-05.jpg" loading="lazy"
+                alt="Close-up of a translucent orange molecule, in front of a background of blurred molecules.">
+        </div>
+
+        <!-- Focus : mon rôle -->
+        <section class="project-feature" aria-labelledby="role-titre">
+            <div class="project-feature-text" data-reveal-group>
+                <p class="eyebrow">My role</p>
+                <h2 id="role-titre">Procedural animation</h2>
+                <p>I handled all of the animation: the motion of every element, driven procedurally, from the scattered stars to the final double helix.</p>
+                <p>Corentin Béchet (CB3D) handled the client relationship and the visual choices: lighting, procedural shaders, camera placement, compositing and final rendering.</p>
+            </div>
+            <figure class="project-feature-media project-feature-media--wide" data-reveal>
+                <img width="1920" height="1080" src="/img/projects/nrj/nrj-06.jpg" loading="lazy"
+                    alt="Close-up of a shiny red three-atom molecule, with blurred colourful molecules in the background.">
+            </figure>
+        </section>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Next project">
+            <a class="case" href="/en/work/rocket.html">
+                <img width="1024" height="576" src="/img/rocket.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Next project</span>
+                    <strong>Rocket Project</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">View project →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

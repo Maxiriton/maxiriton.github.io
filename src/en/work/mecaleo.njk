@@ -1,0 +1,74 @@
+---
+lang: "en"
+title: "MécaLéo – A Virtual Reality Game about Leonardo da Vinci's Machines | Henri Hebeisen"
+description: "MécaLéo, a virtual reality serious game about Leonardo da Vinci's machines, produced by Les Fées Spéciales for the CESR (University of Tours / CNRS). Development, lighting, FX and level art."
+ogType: "article"
+ogTitle: "MécaLéo – A Virtual Reality Game about Leonardo da Vinci's Machines"
+ogDescription: "Explore and complete Leonardo da Vinci's machines in 16th-century settings, in virtual reality."
+ogImage: "/img/projects/mecaleo/mecaleo-1.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/en/projets.html" class="back-link">← Projects</a> · Virtual reality game</p>
+            <h1 id="titre">MécaLéo</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="1280" height="720" src="/img/projects/mecaleo/mecaleo-1.jpg"
+                alt="A Renaissance workshop with red terracotta tiles: light streams in through the windows onto one of Leonardo da Vinci's wooden machines.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="The project">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Studio</dt><dd><a href="https://les-fees-speciales.coop/projets/mecaleo/">Les Fées Spéciales</a></dd></div>
+                <div><dt>For</dt><dd>CESR, University of Tours / CNRS</dd></div>
+                <div><dt>Format</dt><dd>VR game and web version</dd></div>
+                <div><dt>Role</dt><dd>Development, lighting, FX, level art</dd></div>
+                <div><dt>Project lead</dt><dd><a href="https://cpau.tuxfamily.org/">Duy Nguyen</a></dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>A virtual reality serious game exploring Leonardo da Vinci's machines: working from his drawings, players solve mechanical puzzles and complete his unfinished machines, in reconstructed 16th-century settings.</p>
+        </section>
+
+        <!-- Galerie -->
+        <div class="project-gallery" data-reveal-group>
+            <img class="is-wide" width="1280" height="720" src="/img/projects/mecaleo/mecaleo-9.jpg" loading="lazy"
+                alt="A large Gothic hall with a tapestry, a chandelier and a table holding models of machines.">
+            <img width="1280" height="720" src="/img/projects/mecaleo/mecaleo-2.jpg" loading="lazy"
+                alt="A study: Leonardo's drawings pinned up, an armillary sphere and wooden lecterns.">
+            <img width="1280" height="720" src="/img/projects/mecaleo/mecaleo-6.jpg" loading="lazy"
+                alt="A street of 16th-century half-timbered houses, seen from a low angle.">
+        </div>
+        <p class="project-credit eyebrow">Images © Sur les pas de Léonard – Université de Tours / CESR</p>
+
+        <!-- Mon rôle -->
+        <section class="project-feature" aria-labelledby="role-titre">
+            <div class="project-feature-text" data-reveal-group>
+                <p class="eyebrow">My role</p>
+                <h2 id="role-titre">Development, lighting and environments</h2>
+                <p>Within the Les Fées Spéciales team, who finalised all the 3D assets and created the entire gameplay, I took part in developing the game and was in charge of lighting, effects and level dressing.</p>
+                <p>MécaLéo is part of <a href="https://renaissance-transmedia-lab.fr/rtl4/sur-les-pas-de-leonard/">Sur les pas de Léonard</a> (In Leonardo's Footsteps), a science outreach project by the Renaissance Transmedia Lab, alongside a 13-episode web documentary.</p>
+            </div>
+            <figure class="project-feature-media project-feature-media--wide" data-reveal>
+                <img width="1280" height="720" src="/img/projects/mecaleo/mecaleo-3.jpg" loading="lazy"
+                    alt="A library with colourful stained-glass windows displaying several of Leonardo da Vinci's wooden machines.">
+            </figure>
+        </section>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Next project">
+            <a class="case" href="/en/work/clann-arise.html">
+                <img width="1920" height="1080" src="/img/projects/arise.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Next project</span>
+                    <strong>Clann — Arise</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">View project →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

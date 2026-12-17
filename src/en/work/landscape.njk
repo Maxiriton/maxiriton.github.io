@@ -1,0 +1,114 @@
+---
+lang: "en"
+title: "Abstract Landscapes – Made with Blender and Cycles | Henri Hebeisen"
+description: "A series of abstract landscapes made of hundreds of thousands of primitives, inspired by Lee Griggs: hair particles rendered with Cycles, their height driven by an image. Featured on BlenderNation."
+ogType: "article"
+ogTitle: "Abstract Landscapes – Made with Blender and Cycles"
+ogDescription: "Abstract landscapes made of 600,000 particles, rendered with Cycles and sculpted by a single image."
+ogImage: "/img/projects/landscape/landscape-6.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/en/projets.html" class="back-link">← Projects</a> · Personal project · 2014</p>
+            <h1 id="titre">Abstract Landscapes</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="2048" height="848" src="/img/projects/landscape/landscape-6.jpg"
+                alt="Abstract landscape seen from above: thousands of blue-green sticks form fields and lakes.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="The project">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Type</dt><dd>Personal project</dd></div>
+                <div><dt>Inspiration</dt><dd>Lee Griggs</dd></div>
+                <div><dt>Tools</dt><dd>Blender, Cycles, particles</dd></div>
+                <div><dt>Featured on</dt><dd><a href="https://www.blendernation.com/2014/11/07/abstract-landscape-with-blender-lee-griggs-style/">BlenderNation</a>,
+                    <a href="https://blenderartists.org/t/abstract-landscapes/623613">BlenderArtists</a></dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>A series of abstract landscapes made only of simple primitives, in the style of Lee Griggs. Born from a one-day challenge during the Blender Month Challenge, the project kept me busy a few more days to find the right technique.</p>
+        </section>
+
+        <!-- Galerie de rendus -->
+        <div class="project-gallery project-gallery--natural" data-reveal-group>
+            <img width="1920" height="1080" src="/img/projects/landscape/landscape-1.jpg" loading="lazy"
+                alt="Red and pink abstract landscape, furrows of sticks in raking light.">
+            <img width="1920" height="1080" src="/img/projects/landscape/landscape-2.jpg" loading="lazy"
+                alt="Dark green abstract landscape, wavy rows like fields seen up close.">
+            <img class="is-wide" width="2048" height="848" src="/img/projects/landscape/landscape-4.jpg" loading="lazy"
+                alt="Blue and sand abstract landscape, raised ripples like dunes.">
+            <img width="2048" height="848" src="/img/projects/landscape/landscape-5.jpg" loading="lazy"
+                alt="Close-up of golden sticks of varying heights, like a miniature forest.">
+            <img width="2048" height="848" src="/img/projects/landscape/landscape-8.jpg" loading="lazy"
+                alt="Green abstract landscape, rounded relief like wooded hills.">
+            <img class="is-wide" width="2048" height="848" src="/img/projects/landscape/landscape-7.jpg" loading="lazy"
+                alt="A white and grey abstract island made of sticks, isolated on a black background.">
+        </div>
+
+        <!-- Technique -->
+        <section class="services" aria-labelledby="technique-titre">
+            <div class="services-intro" data-reveal>
+                <div>
+                    <p class="eyebrow">Technique</p>
+                    <h2 id="technique-titre">600,000 particles and an image</h2>
+                </div>
+                <p class="mb-0" style="color: var(--muted)">The principle: hundreds of thousands of vertical sticks, their height dictated by a single image. The whole challenge was finding a method Blender could handle.</p>
+            </div>
+            <div class="service-detail" data-reveal-group>
+                <article>
+                    <span class="num">01</span>
+                    <h3>First attempt: Python</h3>
+                    <p>A script creates one cube per pixel of an image and stretches it according to its luminance. Perfect for small images, but Blender chokes beyond a few thousand instances, when around 500,000 were needed.</p>
+                </article>
+                <article>
+                    <span class="num">02</span>
+                    <h3>The solution: particles</h3>
+                    <p>A hair particle system generates 600,000 vertical strands, which Cycles renders as simple cylinders (<em>Line Segment</em> primitives, <em>Thick</em> shape). Rendering hundreds of thousands of strands is no problem at all.</p>
+                </article>
+                <article>
+                    <span class="num">03</span>
+                    <h3>An image drives the height</h3>
+                    <p>A <em>VertexWeightEdit</em> modifier converts a texture (here, a close-up of a cauliflower) into a vertex group that controls the particle length. A <em>Displace</em> using the same texture deforms the ground.</p>
+                </article>
+                <article>
+                    <span class="num">04</span>
+                    <h3>Material and compositing</h3>
+                    <p>The same texture, run through a <em>color ramp</em>, colours the landscape, with a touch of gloss and a little translucency. In compositing: subtle glare, a white gradient for atmosphere, and a vignette.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Coulisses : captures de Blender -->
+        <div class="project-gallery project-gallery--natural project-gallery--ui" data-reveal-group>
+            <img class="is-wide" width="1388" height="525" src="/img/projects/landscape/landscape-grid.jpg" loading="lazy"
+                alt="The heavily subdivided plane in the Blender viewport, seen from above with the camera.">
+            <img class="is-third" width="477" height="371" src="/img/projects/landscape/landscape-modif.jpg" loading="lazy"
+                alt="VertexWeightEdit modifier settings: Sphere falloff, default weight 0.5, red channel.">
+            <img class="is-third" width="477" height="716" src="/img/projects/landscape/landscape-modif2.jpg" loading="lazy"
+                alt="The cauliflower texture used to drive the particle height.">
+            <img class="is-third" width="474" height="720" src="/img/projects/landscape/landscape-modif3.jpg" loading="lazy"
+                alt="The modifier stack: VertexWeightEdit, Displace and particle system.">
+            <img width="800" height="293" src="/img/projects/landscape/landscape-material.jpg" loading="lazy"
+                alt="The material node tree in Cycles: texture, color ramp, glossy and translucency.">
+            <img width="1370" height="578" src="/img/projects/landscape/landscape-compositing.jpg" loading="lazy"
+                alt="The compositing node tree: glare, gradient and vignette.">
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Next project">
+            <a class="case" href="/en/work/robots_reel.html">
+                <img width="1920" height="1080" src="/img/projects/robots/robots-0136.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Next project</span>
+                    <strong>Robots Reel</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">View project →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

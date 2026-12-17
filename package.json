@@ -1,0 +1,13 @@
+{
+  "name": "henri-hebeisen-site",
+  "private": true,
+  "type": "module",
+  "description": "Site de Henri Hebeisen, généré avec Eleventy",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve --port=8765"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}

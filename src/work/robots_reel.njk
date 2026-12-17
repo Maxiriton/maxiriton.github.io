@@ -1,0 +1,69 @@
+---
+lang: "fr"
+title: "Robots Reel – Personnages robots modélisés avec Blender | Henri Hebeisen"
+description: "Robots Reel : une présentation des robots créés pour mes illustrations, modélisés et texturés dans Blender, matériaux refaits pour Cycles. Relayé par 3DVF."
+ogType: "article"
+ogTitle: "Robots Reel – Personnages robots modélisés avec Blender"
+ogDescription: "Les robots de mes illustrations réunis dans un reel : modélisation, texturing et rendu avec Blender et Cycles."
+ogImage: "/img/projects/robots/robots-0136.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/projets.html" class="back-link">← Projets</a> · Projet personnel · 2014</p>
+            <h1 id="titre">Robots Reel</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="1920" height="1080" src="/img/projects/robots/robots-0136.jpg"
+                alt="Un robot jaune trapu à la peinture écaillée, bras tendus, posé sur un socle en bois.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="Le projet">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Type</dt><dd>Projet personnel</dd></div>
+                <div><dt>Rôle</dt><dd>Modélisation, texturing, rendu</dd></div>
+                <div><dt>Outils</dt><dd>Blender, Cycles</dd></div>
+                <div><dt>Musique</dt><dd>Chloé Picard</dd></div>
+                <div><dt>Relayé par</dt><dd><a href="https://3dvf.com/actualite-10559-henri-hebeisen-robots-sous-blender-html/">3DVF</a>,
+                    <a href="https://blenderartists.org/t/robots-reel/617593">BlenderArtists</a></dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>Les robots que j'ai créés au fil des années pour mes illustrations, réunis dans un reel.
+                Conçus à l'origine pour différents moteurs de rendu, ils ont tous été modélisés et texturés dans Blender,
+                puis leurs matériaux entièrement refaits pour Cycles.</p>
+        </section>
+
+        <!-- Le reel -->
+        <div class="project-media" data-reveal-group>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://player.vimeo.com/video/102264142?dnt=1" title="Robots Reel" loading="lazy"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Galerie -->
+        <div class="project-gallery" data-reveal-group>
+            <img width="1920" height="1080" src="/img/projects/robots/robots-0008.jpg" loading="lazy"
+                alt="Un robot rouge aux formes carrées, tête cubique et yeux jaunes lumineux, debout sur un socle en bois.">
+            <img width="1920" height="1080" src="/img/projects/robots/robots-0144.jpg" loading="lazy"
+                alt="Un robot blanc et rouge, mince, aux grands yeux ronds, debout sur un socle en bois.">
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Projet suivant">
+            <a class="case" href="/work/marchandise.html">
+                <img width="2560" height="1384" src="/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Projet suivant</span>
+                    <strong>La Plus Précieuse des Marchandises</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">Voir le projet →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

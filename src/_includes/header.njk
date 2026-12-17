@@ -1,0 +1,31 @@
+{#- Menu commun. Sur l'accueil (headerVariant: hero), il est posé sur la vidéo. -#}
+{%- set t = i18n[lang] -%}
+{%- set home = "/index.html" | locale(lang) | pretty -%}
+{%- macro navItems() -%}
+        <ul class="nav nav-pills">
+{%- for item in t.nav %}
+{%- set href = item.url | locale(lang) %}
+          <li class="nav-item"><a href="{{ href }}" class="nav-link nav-link-ltr"{% if page.url == href %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{%- endfor %}
+          <li class="nav-item"><a href="{{ page.url | locale(t.other) | pretty }}" class="nav-link nav-link-ltr lang-switch" hreflang="{{ t.other }}" lang="{{ t.other }}" title="{{ t.switchTitle }}">{{ t.switchLabel }}</a></li>
+        </ul>
+{%- endmacro -%}
+{%- if headerVariant == "hero" %}
+    <header class="site-header">
+      <div class="container-fluid site-gutter d-flex flex-wrap justify-content-center py-3">
+        <a href="{{ home }}" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-light text-decoration-none">
+          <span class="fs-4">Henri Hebeisen</span>
+        </a>
+{{ navItems() }}
+      </div>
+    </header>
+{%- else %}
+    <div class="container-fluid site-gutter">
+      <header class="d-flex flex-wrap justify-content-center py-3{% if headerSpacing != false %} mb-4{% endif %}">
+        <a href="{{ home }}" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none">
+          <span class="fs-4">Henri Hebeisen</span>
+        </a>
+{{ navItems() }}
+      </header>
+    </div>
+{%- endif %}

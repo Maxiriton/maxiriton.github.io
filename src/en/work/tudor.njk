@@ -1,0 +1,93 @@
+---
+lang: "en"
+title: "Tudor Heritage Ranger – 3D Watch Modelling in Blender | Henri Hebeisen"
+description: "A faithful remodel of the Tudor Heritage Ranger watch in Blender: modelling, UV unwrapping, Substance Painter texturing, shading and an animation rig."
+ogType: "article"
+ogTitle: "Tudor Heritage Ranger – 3D Watch Modelling in Blender"
+ogImage: "/img/projects/tudor/front-34.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/en/projets.html" class="back-link">← Projects</a> · Personal project · Watchmaking · 2025</p>
+            <h1 id="titre">Tudor — Heritage Ranger</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="2560" height="1440" src="/img/projects/tudor/side.jpg" alt="The Tudor Heritage Ranger watch in profile, crown in the foreground, on a dark background.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="The project">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Type</dt><dd>Personal project</dd></div>
+                <div><dt>Model</dt><dd>Tudor Heritage Ranger</dd></div>
+                <div><dt>Role</dt><dd>Modelling, texturing, lookdev, rig</dd></div>
+                <div><dt>Tools</dt><dd>Blender, Substance Painter</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>After years working for luxury watchmakers in Geneva under non-disclosure agreements, I remodelled Tudor's Heritage Ranger to show that craft: maximum fidelity to the original, finishes brought to the fore, and a rig designed for a short presentation animation.</p>
+        </section>
+
+        <!-- Galerie de rendus -->
+        <div class="project-gallery project-gallery--natural" data-reveal-group>
+            <img width="1920" height="2560" src="/img/projects/tudor/front-34.jpg" loading="lazy"
+                alt="The watch in three-quarter front view: black dial, Arabic numerals, steel bracelet.">
+            <img width="2560" height="2560" src="/img/projects/tudor/back.jpg" loading="lazy"
+                alt="The back of the watch and its caseback.">
+            <img width="2560" height="1077" class="is-wide" src="/img/projects/tudor/close_up_1.jpg" loading="lazy"
+                alt="Grazing close-up of the dial: Tudor Genève logo, indices and hands.">
+            <img width="2560" height="1440" src="/img/projects/tudor/close_up_2.jpg" loading="lazy"
+                alt="Close-up of the crown engraved with the Tudor rose and the brushed side of the case.">
+            <img width="2560" height="1440" src="/img/projects/tudor/closeup_bracelet.jpg" loading="lazy"
+                alt="Close-up of the bracelet clasp, engraved Tudor.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/bracelet.jpg" loading="lazy"
+                alt="The steel bracelet in profile, clasp open.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/close_up_3.jpg" loading="lazy"
+                alt="The dial from a low angle: red seconds hand and the words Rotor Self-Winding.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/close_up_cadran.jpg" loading="lazy"
+                alt="Close-up of the dial: the 12 numeral, Tudor Genève logo and hands.">
+            <img width="1920" height="2560" src="/img/projects/tudor/large.jpg" loading="lazy"
+                alt="The watch on a light surface, in a shaft of light.">
+            <img width="1920" height="2560" src="/img/projects/tudor/front.jpg" loading="lazy"
+                alt="The watch from the front on a dark background, red seconds hand.">
+        </div>
+
+        <!-- Focus -->
+        <section class="project-feature" aria-labelledby="making-titre">
+            <div class="project-feature-text" data-reveal-group>
+                <p class="eyebrow">Making-of</p>
+                <h2 id="making-titre">Everything modelled by hand</h2>
+                <p>Without access to CAD drawings, every part was modelled, unwrapped and textured by hand. Textures were painted in Substance Painter and finalised directly in Blender.</p>
+                <p>The project was also a chance to develop a dedicated rig, robust enough to animate a short presentation of the watch.</p>
+            </div>
+            <figure class="project-feature-media" data-reveal>
+                <video src="/videos/tudor.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3D presentation animation of the Tudor watch"></video>
+            </figure>
+        </section>
+
+        <!-- Coulisses -->
+        <div class="project-gallery project-gallery--natural" data-reveal-group>
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/viewport.jpeg" loading="lazy"
+                alt="The 3D model of the watch in the Blender viewport.">
+            <img width="1920" height="2560" class="is-third" src="/img/projects/tudor/wireframe.jpeg" loading="lazy"
+                alt="Wireframe view of the 3D model of the watch.">
+            <img width="663" height="663" class="is-third" src="/img/projects/tudor/bts.JPG" loading="lazy"
+                alt="The render scene in Blender: camera, lights and watch.">
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Next project">
+            <a class="case" href="/en/work/airbus-future-factory.html">
+                <img width="1919" height="1079" src="/img/projects/airbus_future_factory.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Next project</span>
+                    <strong>Airbus — Inside the Future Factory</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">View project →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

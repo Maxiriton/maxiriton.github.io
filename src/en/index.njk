@@ -1,0 +1,296 @@
+---
+lang: "en"
+title: "Henri Hebeisen – Freelance Blender Consultant and Trainer"
+description: "Certified Blender consultant and trainer, technical director at a 3D studio. Tailored Blender training for companies and studios, on site or remote."
+ogTitle: "Henri Hebeisen – Freelance Blender Consultant and Trainer"
+ogDescription: "Tailored Blender training and technical support for 3D projects, for companies and studios."
+ogImage: "/img/og-accueil.jpg"
+headerVariant: "hero"
+---
+{% extends "base.njk" %}
+{% block head %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://www.henri-hebeisen.com/#henri",
+            "name": "Henri Hebeisen",
+            "jobTitle": "Technical director, Blender consultant and trainer",
+            "url": "https://www.henri-hebeisen.com/en/",
+            "email": "mailto:henri.hebeisen@gmail.com",
+            "knowsAbout": ["Blender", "3D", "Shading", "Eevee", "Cycles", "Production pipeline", "Blender training", "Blender consulting"],
+            "address": { "@type": "PostalAddress", "addressLocality": "Bidart", "addressCountry": "FR" },
+            "sameAs": [
+              "https://www.linkedin.com/in/henrihebeisen/",
+              "https://mastodon.social/@henrih",
+              "https://www.editions-eyrolles.com/auteurs/henri-hebeisen"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://www.henri-hebeisen.com/#service",
+            "name": "Henri Hebeisen – Blender training and consulting",
+            "url": "https://www.henri-hebeisen.com/en/",
+            "founder": { "@id": "https://www.henri-hebeisen.com/#henri" },
+            "areaServed": ["FR", "CH", "BE"],
+            "availableLanguage": ["fr", "en"],
+            "serviceType": ["Blender training", "Blender consulting", "3D technical direction"]
+          }
+        ]
+      }
+    </script>
+    <noscript><style>.site-header{position:absolute}</style></noscript>
+{% endblock %}
+{% block main %}
+    <main>
+      <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto"
+               poster="/img/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+          <source src="/videos/hero.webm" type="video/webm">
+          <source src="/videos/hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content container text-center">
+          <h1 class="display-3 fw-bold">Technical Director, 3D Generalist and Blender Trainer</h1>
+        </div>
+        <a href="#projets" class="hero-scroll" aria-label="See the projects"><i class="bi bi-chevron-down"></i></a>
+      </section>
+
+      <!-- 1. PROJETS : les images d'abord, texte réduit à une légende -->
+      <section id="projets" class="work" aria-labelledby="projets-titre">
+        <div class="work-head" data-reveal>
+          <div>
+            <p class="eyebrow">Selected projects</p>
+            <h2 id="projets-titre">Work</h2>
+          </div>
+          <a href="/en/projets.html" class="link-arrow">All projects →</a>
+        </div>
+
+        <div class="work-grid" data-reveal-group>
+          <article class="tile tile--wide">
+            <a href="/en/work/marchandise.html">
+              <div class="tile-media">
+                <img src="/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg" alt="" loading="lazy">
+                <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+                  <source src="/videos/home/lppm.webm" type="video/webm">
+                  <source src="/videos/home/lppm.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="tile-caption">
+                <strong>The Most Precious of Cargoes</strong>
+                <span class="eyebrow">Feature film · Technical direction</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="tile tile--7">
+            <a href="/en/work/tudor.html">
+              <div class="tile-media">
+                <img src="/img/projects/tudor.jpg" alt="" loading="lazy">
+                <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+                  <source src="/videos/home/tudor.webm" type="video/webm">
+                  <source src="/videos/home/tudor.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="tile-caption">
+                <strong>Tudor — Heritage Ranger</strong>
+                <span class="eyebrow">Modelling · Lookdev</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="tile tile--5">
+            <a href="/en/work/clann-arise.html">
+              <div class="tile-media">
+                <img src="/img/projects/arise.jpg" alt="" loading="lazy">
+                <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+                  <source src="/videos/home/clann.webm" type="video/webm">
+                  <source src="/videos/home/clann.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="tile-caption">
+                <strong>Clann — Arise</strong>
+                <span class="eyebrow">Visualizer · Cycles</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="tile tile--5">
+            <a href="/en/work/rocket.html">
+              <div class="tile-media">
+                <img src="/img/rocket.jpg" alt="" loading="lazy">
+              </div>
+              <div class="tile-caption">
+                <strong>Rocket Project</strong>
+                <span class="eyebrow">Short film · In progress</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="tile tile--7">
+            <a href="/en/work/airbus-future-factory.html">
+              <div class="tile-media">
+                <img src="/img/projects/airbus_future_factory.jpg" alt="" loading="lazy">
+                <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+                  <source src="/videos/home/airbus.webm" type="video/webm">
+                  <source src="/videos/home/airbus.mp4" type="video/mp4">
+                </video>
+              </div>
+              <div class="tile-caption">
+                <strong>Airbus — Inside the Future Factory</strong>
+                <span class="eyebrow">Corporate film · Pipeline</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2. FORMATION : une grande photo, un message, une preuve -->
+      <section id="formation" class="training" aria-labelledby="formation-titre">
+        <div class="training-media" data-reveal>
+          <img src="/img/formation/training_focal.jpg" alt="On-site Blender training in Neuchâtel, Switzerland" loading="lazy">
+        </div>
+        <div class="training-body" data-reveal-group>
+          <p class="eyebrow">Training</p>
+          <h2 id="formation-titre">Train your teams in Blender, with real production experience.</h2>
+          <p class="lead">As a certified trainer, I run tailored courses on site or remotely, for teams or one-to-one.</p>
+          <ul class="pill-list" aria-label="Training examples">
+            <li>Moving from Maya or 3ds Max</li>
+            <li>Eevee and Cycles shading</li>
+            <li>Geometry Nodes</li>
+            <li>Individual coaching</li>
+          </ul>
+          <figure class="quote">
+            <blockquote><p>“Henri struck just the right balance between technical depth and teaching.”</p></blockquote>
+            <figcaption>Benjamin Louis, Principal Designer, Forvia</figcaption>
+          </figure>
+          <p class="mb-0"><a href="/en/formation.html" class="btn btn-dark btn-lg px-4">Explore training</a></p>
+        </div>
+      </section>
+
+      <div class="clients" data-reveal>
+        <p class="eyebrow">Trusted by</p>
+        <div class="logo-strip">
+          <img src="/img/formation/airbus.webp" alt="Airbus" loading="lazy">
+          <img src="/img/formation/HSLU.webp" alt="HSLU – Hochschule Luzern" loading="lazy">
+          <img src="/img/formation/miju.webp" alt="Miju Games" loading="lazy">
+          <img src="/img/formation/forvia.webp" alt="Forvia" loading="lazy">
+          <img src="/img/formation/ynov.webp" alt="Ynov" loading="lazy">
+          <img src="/img/formation/fees.webp" alt="Les Fées Spéciales" loading="lazy">
+          <img src="/img/formation/milan.webp" alt="Milan" loading="lazy">
+          <img src="/img/formation/cergy.webp" alt="CY Cergy Paris Université" loading="lazy">
+        </div>
+      </div>
+
+      <!-- 3. PRESTATIONS : liste numérotée, lisible en un coup d'œil -->
+      <section id="prestations" class="services" aria-labelledby="prestations-titre">
+        <div class="services-intro" data-reveal>
+          <div>
+            <p class="eyebrow">Services</p>
+            <h2 id="prestations-titre">Technical direction and Blender consulting</h2>
+          </div>
+          <p class="mb-0" style="color: var(--muted)">Technical director at studio 3.0 in Angoulême, I also work freelance with studios and companies to unblock and structure their 3D projects.</p>
+        </div>
+        <ul class="services-list" data-reveal-group>
+          <li>
+            <span class="num">01</span>
+            <h3>Production pipeline</h3>
+            <p>Structuring the steps, conventions and file exchanges of a Blender production.</p>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <h3>Tools and add-ons</h3>
+            <p>Developing the add-ons and extensions that save your teams time.</p>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <h3>Geometry Nodes and LookDev</h3>
+            <p>Building procedural setups and production-ready materials.</p>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <h3>Audit and support</h3>
+            <p>Reviewing your workflows, solving a technical roadblock, leading a team.</p>
+          </li>
+        </ul>
+        <p class="mt-5 mb-0"><a href="/en/prestations.html" class="link-arrow">See all services →</a></p>
+      </section>
+
+      <!-- Publications (réduites) + appel à l'action final -->
+      <div class="closing">
+        <section class="books" aria-labelledby="publications-titre" data-reveal>
+          <div>
+            <p class="eyebrow">Publications</p>
+            <h2 id="publications-titre" class="h4 mt-2">Author for Eyrolles and Elephorm</h2>
+          </div>
+          <ul>
+            <li><a href="https://www.eyrolles.com/Informatique/Livre/rendu-3d-avec-blender-et-cycles-9782212142310/"><cite>Rendu 3D avec Blender et Cycles</cite></a> — Eyrolles (in French)</li>
+            <li><a href="https://www.eyrolles.com/Audiovisuel/Livre/la-3d-libre-avec-blender-9782416020803/"><cite>La 3D libre avec Blender</cite></a> — Eyrolles, with Olivier Saraja and Boris Fauret (in French)</li>
+            <li>Three video courses for <a href="https://www.elephorm.com/formation/apprendre-blender-27x-les-fondamentaux">Elephorm</a> (in French)</li>
+          </ul>
+        </section>
+
+        <section class="cta" aria-labelledby="contact-titre" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-titre">Got a project? <a href="/en/contact.html">Let's talk.</a></h2>
+          <p>Or find me on <a href="https://www.linkedin.com/in/henrihebeisen/">LinkedIn</a> and <a href="https://mastodon.social/@henrih" rel="me">Mastodon</a>.</p>
+        </section>
+      </div>
+    </main>
+{% endblock %}
+{% block scripts %}
+    <script>
+      (function () {
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Hero: no autoplay when the visitor prefers reduced motion
+        var hv = document.querySelector('.hero-video');
+        if (hv && reduce) { hv.removeAttribute('autoplay'); hv.pause(); }
+
+        // Menu : style compact une fois le hero dépassé
+        var header = document.querySelector('.site-header');
+        var hero = document.querySelector('.hero');
+        var ticking = false;
+        function update() {
+          header.classList.toggle('is-past-hero', window.scrollY >= hero.offsetHeight - header.offsetHeight);
+          ticking = false;
+        }
+        window.addEventListener('scroll', function () {
+          if (!ticking) { ticking = true; requestAnimationFrame(update); }
+        }, { passive: true });
+        window.addEventListener('resize', update);
+        update();
+
+        // Vignettes : la vidéo n'apparaît qu'une fois qu'elle joue vraiment
+        // (sinon l'image fixe reste visible, même si le fichier vidéo n'existe pas encore)
+        if (reduce) return;
+        var tiles = document.querySelectorAll('.tile');
+        function play(tile) {
+          var v = tile.querySelector('video');
+          if (!v) return;
+          var p = v.play();
+          if (p && p.then) p.then(function () { tile.classList.add('is-playing'); }).catch(function () {});
+        }
+        function stop(tile) {
+          var v = tile.querySelector('video');
+          if (!v) return;
+          v.pause();
+          tile.classList.remove('is-playing');
+        }
+        if (window.matchMedia('(hover: none)').matches && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { e.isIntersecting ? play(e.target) : stop(e.target); });
+          }, { threshold: 0.6 });
+          tiles.forEach(function (t) { io.observe(t); });
+        } else {
+          tiles.forEach(function (t) {
+            t.addEventListener('mouseenter', function () { play(t); });
+            t.addEventListener('mouseleave', function () { stop(t); });
+            t.addEventListener('focusin', function () { play(t); });
+            t.addEventListener('focusout', function () { stop(t); });
+          });
+        }
+      })();
+    </script>
+{% endblock %}

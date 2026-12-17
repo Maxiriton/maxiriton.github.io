@@ -1,0 +1,97 @@
+---
+lang: "fr"
+title: "Contact – Directeur technique et formateur Blender | Henri Hebeisen"
+description: "Contactez Henri Hebeisen, directeur technique, consultant freelance et formateur certifié Blender : projets 3D, pipeline, formations."
+author: "Henri Hebeisen"
+ogTitle: "Contact | Henri Hebeisen"
+ogDescription: "Un projet 3D, un besoin de formation Blender ? Écrivez-moi."
+ogImage: "/img/og-accueil.jpg"
+headerSpacing: false
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main class="contact">
+        <!-- Colonne image : un rendu en grand, le titre et les coordonnées directes -->
+        <aside class="contact-aside">
+            <img src="/img/hero-poster.jpg" alt="" class="contact-aside-img">
+            <div class="contact-aside-body" data-reveal-group>
+                <p class="eyebrow">Contact</p>
+                <h1>Parlons de votre projet.</h1>
+                <p class="contact-aside-lead">Un projet 3D, un besoin de consulting sur Blender ou sur votre pipeline, une formation ?
+                    Décrivez-moi votre demande, je vous réponds rapidement.</p>
+                <dl class="contact-details">
+                    <div>
+                        <dt>E-mail</dt>
+                        <dd><a href="mailto:henri.hebeisen@gmail.com">henri.hebeisen@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>Basé à</dt>
+                        <dd>Bidart — interventions en France, Suisse et Belgique, sur site ou à distance</dd>
+                    </div>
+                    <div>
+                        <dt>Ailleurs</dt>
+                        <dd>
+                            <a href="https://www.linkedin.com/in/henrihebeisen/">LinkedIn</a> ·
+                            <a href="https://mastodon.social/@henrih" rel="me">Mastodon</a>
+                        </dd>
+                    </div>
+                </dl>
+            </div>
+        </aside>
+
+        <!-- Colonne formulaire -->
+        <section class="contact-form-wrap" aria-labelledby="form-titre">
+            <h2 id="form-titre" class="visually-hidden">Formulaire de contact</h2>
+            <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" data-reveal>
+                <input type="hidden" name="access_key" value="475756f8-b75a-4ad8-8877-288bc5faa345">
+                <input type="hidden" name="subject" value="Nouveau message depuis henri-hebeisen.com">
+                <input type="hidden" name="from_name" value="Site henri-hebeisen.com">
+                <input type="hidden" name="redirect" value="https://www.henri-hebeisen.com/merci.html">
+
+                <fieldset class="field">
+                    <legend class="eyebrow">Votre demande concerne</legend>
+                    <div class="chips">
+                        <input type="radio" id="sujet-projet" name="sujet" value="Projet / prestation" checked>
+                        <label for="sujet-projet">Un projet 3D</label>
+                        <input type="radio" id="sujet-consulting" name="sujet" value="Consulting / pipeline">
+                        <label for="sujet-consulting">Consulting / pipeline</label>
+                        <input type="radio" id="sujet-formation" name="sujet" value="Formation">
+                        <label for="sujet-formation">Une formation</label>
+                        <input type="radio" id="sujet-autre" name="sujet" value="Autre">
+                        <label for="sujet-autre">Autre chose</label>
+                    </div>
+                </fieldset>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="nom" class="eyebrow">Nom</label>
+                        <input type="text" id="nom" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email" class="eyebrow">E-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="societe" class="eyebrow">Studio ou entreprise <span class="optional">(facultatif)</span></label>
+                    <input type="text" id="societe" name="societe" autocomplete="organization">
+                </div>
+
+                <div class="field">
+                    <label for="message" class="eyebrow">Message</label>
+                    <textarea id="message" name="message" rows="6" required
+                        placeholder="Quelques mots sur votre projet, vos délais, votre équipe…"></textarea>
+                </div>
+
+                <!-- Anti-spam : champ caché que seuls les robots remplissent -->
+                <input type="checkbox" name="botcheck" class="d-none" tabindex="-1" autocomplete="off">
+
+                <div class="form-submit">
+                    <button type="submit" class="btn btn-dark btn-lg px-4">Envoyer le message <span aria-hidden="true">→</span></button>
+                    <p class="small mb-0">Les informations saisies servent uniquement à répondre à votre demande et ne sont pas conservées sur ce site.</p>
+                </div>
+            </form>
+        </section>
+    </main>
+{% endblock %}

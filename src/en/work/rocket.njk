@@ -1,0 +1,59 @@
+---
+lang: "en"
+title: "Rocket Project – 3D Science-Fiction Short Film | Henri Hebeisen"
+description: "Rocket Project: a science-fiction short film in production, made with Blender and rendered with Cycles."
+ogType: "article"
+ogTitle: "Rocket Project – 3D Science-Fiction Short Film"
+ogImage: "/img/rocket.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/en/projets.html" class="back-link">← Projects</a> · Short film · In progress since 2017</p>
+            <h1 id="titre">Rocket Project</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="1024" height="576" src="/img/rocket.jpg" alt="An old retro rocket, white and red, in a dark setting.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="The project">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Type</dt><dd>Science-fiction short film</dd></div>
+                <div><dt>Status</dt><dd>In production since 2017</dd></div>
+                <div><dt>Tools</dt><dd>Blender, Cycles</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>For several years now, I've been working on a science-fiction short film in my spare time: the journey of an old rocket across the solar system.</p>
+        </section>
+
+        <!-- Teaser et générateur de fusées -->
+        <div class="project-media" data-reveal-group>
+            <div class="ratio " style="--bs-aspect-ratio: 41.56%">
+                <iframe src="https://player.vimeo.com/video/227497099?badge=0&amp;autopause=0&amp;loop=1" title="Rocket Project – teaser" loading="lazy"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="ratio " style="--bs-aspect-ratio: 41.56%">
+                <iframe src="https://player.vimeo.com/video/240815164?badge=0&amp;autopause=0" title="Vintage Rocket Generator" loading="lazy"
+                    allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Next project">
+            <a class="case" href="/en/work/landscape.html">
+                <img width="2048" height="848" src="/img/projects/landscape/landscape-6.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Next project</span>
+                    <strong>Abstract Landscapes</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">View project →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

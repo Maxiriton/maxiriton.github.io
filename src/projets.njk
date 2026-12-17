@@ -1,0 +1,111 @@
+---
+lang: "fr"
+title: "Projets 3D – Tudor, Airbus et plus | Henri Hebeisen"
+description: "Projets 3D réalisés avec Blender : direction technique de La Plus Précieuse des Marchandises, Tudor, Airbus, Clann et Rocket Project. Rôle, outils et détails de chaque réalisation."
+ogTitle: "Projets 3D – Henri Hebeisen"
+ogDescription: "Sélection de projets 3D réalisés avec Blender : Tudor, Airbus, Clann, La Plus Précieuse des Marchandises."
+ogImage: "/img/projects/lppm.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+      <!-- Introduction : réduite au titre, les images parlent -->
+      <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+        <p class="eyebrow">Projets</p>
+        <h1 id="titre">Travaux</h1>
+      </section>
+
+      <!-- Un projet = une grande image ; le détail est dans la page du projet -->
+      <section class="case-list" aria-label="Liste des projets">
+        <a class="case" href="/work/marchandise.html" data-reveal>
+          <img src="/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg" alt="" loading="eager">
+          <span class="case-caption">
+            <span class="eyebrow">Long métrage d'animation · Direction technique</span>
+            <strong>La Plus Précieuse des Marchandises</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/tudor.html" data-reveal>
+          <img src="/img/projects/tudor.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Projet personnel · Modélisation, LookDev</span>
+            <strong>Tudor — Heritage Ranger</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/airbus-future-factory.html" data-reveal>
+          <img src="/img/projects/airbus_future_factory.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Film corporate · Pipeline, rendu</span>
+            <strong>Airbus — Inside the Future Factory</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/mecaleo.html" data-reveal>
+          <img src="/img/projects/mecaleo/mecaleo-1.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Jeu en réalité virtuelle · Lighting, FX, level art</span>
+            <strong>MécaLéo</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/clann-arise.html" data-reveal>
+          <img src="/img/projects/arise.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Visualizer musical · Animation, Cycles</span>
+            <strong>Clann — Arise</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/encounter.html" data-reveal>
+          <img src="/img/projects/encounter/encounter-cover.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Court métrage · Lighting, compositing</span>
+            <strong>The Encounter</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/nrj.html" data-reveal>
+          <img src="/img/projects/nrj/nrj-07.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Film de marque · Animation procédurale</span>
+            <strong>NRJ</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/rocket.html" data-reveal>
+          <img src="/img/rocket.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Court métrage · En cours</span>
+            <strong>Rocket Project</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/landscape.html" data-reveal>
+          <img src="/img/projects/landscape/landscape-6.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Projet personnel · Particules, Cycles</span>
+            <strong>Abstract Landscapes</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+        <a class="case" href="/work/robots_reel.html" data-reveal>
+          <img src="/img/projects/robots/robots-0136.jpg" alt="" loading="lazy">
+          <span class="case-caption">
+            <span class="eyebrow">Projet personnel · Modélisation, Cycles</span>
+            <strong>Robots Reel</strong>
+          </span>
+          <span class="case-more" aria-hidden="true">Voir le projet →</span>
+        </a>
+      </section>
+
+      <!-- Appel à l'action -->
+      <div class="closing">
+        <section class="cta" aria-labelledby="contact-titre" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-titre">Un projet ? <a href="/contact.html">Parlons-en.</a></h2>
+          <p>Direction technique, <a href="/prestations.html">consulting</a> ou <a href="/formation.html">formation</a> : décrivez-moi votre besoin.</p>
+        </section>
+      </div>
+    </main>
+{% endblock %}

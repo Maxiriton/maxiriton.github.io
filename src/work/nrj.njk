@@ -1,0 +1,77 @@
+---
+lang: "fr"
+title: "NRJ – Animation procédurale 3D | Henri Hebeisen"
+description: "Animation procédurale d'une odyssée 3D pour NRJ : des milliers d'étoiles, une par programme, s'assemblent en une structure ADN. En collaboration avec le studio CB3D."
+ogType: "article"
+ogTitle: "NRJ – Animation procédurale 3D"
+ogDescription: "Des milliers d'étoiles, une par programme, s'assemblent en une structure ADN : l'animation procédurale d'une odyssée 3D pour NRJ."
+ogImage: "/img/projects/nrj/nrj-07.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/projets.html" class="back-link">← Projets</a> · Film de marque · 2015</p>
+            <h1 id="titre">NRJ</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="1920" height="1080" src="/img/projects/nrj/nrj-07.jpg"
+                alt="Des milliers de molécules colorées reliées entre elles s'assemblent en une double hélice d'ADN sur fond bleu nuit.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="Le projet">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Client</dt><dd>NRJ</dd></div>
+                <div><dt>Studio</dt><dd><a href="https://cb3d.fr/portfolio/nrj">CB3D</a> — Corentin Béchet</dd></div>
+                <div><dt>Rôle</dt><dd>Animation procédurale</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>Une odyssée visuelle pour raconter la richesse des contenus NRJ :
+                des milliers d'étoiles, une par programme, s'assemblent peu à peu en une structure ADN vivante,
+                symbole de l'identité de la marque.</p>
+        </section>
+
+        <!-- Galerie : la progression de l'animation -->
+        <div class="project-gallery" data-reveal-group>
+            <img class="is-wide" width="1920" height="1080" src="/img/projects/nrj/nrj-01.jpg" loading="lazy"
+                alt="Début de l'animation : de petites molécules colorées dispersées dans l'espace sombre.">
+            <img width="1920" height="1080" src="/img/projects/nrj/nrj-02.jpg" loading="lazy"
+                alt="Les molécules commencent à converger vers un point central.">
+            <img width="1920" height="1080" src="/img/projects/nrj/nrj-03.jpg" loading="lazy"
+                alt="Les molécules forment une spirale autour d'un noyau lumineux.">
+            <img class="is-wide" width="1920" height="1080" src="/img/projects/nrj/nrj-05.jpg" loading="lazy"
+                alt="Gros plan sur une molécule orange translucide, devant un fond de molécules floues.">
+        </div>
+
+        <!-- Focus : mon rôle -->
+        <section class="project-feature" aria-labelledby="role-titre">
+            <div class="project-feature-text" data-reveal-group>
+                <p class="eyebrow">Mon rôle</p>
+                <h2 id="role-titre">L'animation procédurale</h2>
+                <p>J'ai pris en charge toute l'animation : le mouvement de chaque élément, piloté de façon procédurale,
+                    des étoiles dispersées jusqu'à la double hélice finale.</p>
+                <p>Corentin Béchet (CB3D) a assuré le contact client et les choix visuels : éclairage, shaders procéduraux,
+                    placement caméra, compositing et rendu final.</p>
+            </div>
+            <figure class="project-feature-media project-feature-media--wide" data-reveal>
+                <img width="1920" height="1080" src="/img/projects/nrj/nrj-06.jpg" loading="lazy"
+                    alt="Gros plan sur une molécule rouge brillante à trois atomes, molécules colorées floues en arrière-plan.">
+            </figure>
+        </section>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Projet suivant">
+            <a class="case" href="/work/rocket.html">
+                <img width="1024" height="576" src="/img/rocket.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Projet suivant</span>
+                    <strong>Rocket Project</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">Voir le projet →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}

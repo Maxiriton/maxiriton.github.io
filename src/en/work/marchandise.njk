@@ -1,0 +1,123 @@
+---
+lang: "en"
+title: "The Most Precious of Cargoes – 3D Technical Direction | Henri Hebeisen"
+description: "Technical direction on Michel Hazanavicius's film at studio 3.0 in Angoulême: Blender pipeline, tools and a procedural train built in Geometry Nodes."
+ogType: "article"
+ogTitle: "The Most Precious of Cargoes – 3D Technical Direction"
+ogImage: "/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg"
+---
+{% extends "base.njk" %}
+{% block main %}
+    <main>
+        <!-- Titre -->
+        <section class="page-intro page-intro--compact" aria-labelledby="titre" data-reveal-group>
+            <p class="eyebrow"><a href="/en/projets.html" class="back-link">← Projects</a> · Animated feature film · 2021–2024</p>
+            <h1 id="titre">The Most Precious of Cargoes</h1>
+        </section>
+
+        <!-- Image principale, bord à bord -->
+        <figure class="project-cover">
+            <img width="2560" height="1384" src="/img/projects/lppm/la-plus-precieuse-des-marchandises.jpg"
+                alt="A figure in a coat walks along a snowy railway track towards a train whose headlights pierce the snow, between tall dark trees. Still from the film.">
+        </figure>
+
+        <!-- Fiche du projet + introduction -->
+        <section class="project-summary" aria-label="The project">
+            <dl class="project-meta" data-reveal-group>
+                <div><dt>Director</dt><dd>Michel Hazanavicius</dd></div>
+                <div><dt>Original title</dt><dd>La Plus Précieuse des Marchandises</dd></div>
+                <div><dt>Studio</dt><dd>3.0, Angoulême</dd></div>
+                <div><dt>Role</dt><dd>Technical director</dd></div>
+                <div><dt>Tools</dt><dd>Blender, Kitsu, TVPaint, Python</dd></div>
+            </dl>
+            <p class="project-lead" data-reveal>From 2021 to 2024, I was technical director at studio 3.0 on Michel Hazanavicius's film: designing the pipeline, developing the artists' tools and supervising all of the 3D work.</p>
+        </section>
+
+        <!-- Galerie : les images d'abord -->
+        <div class="project-gallery" data-reveal-group>
+            <img width="2560" height="1384" class="is-wide" src="/img/projects/lppm/la-plus-precieuse-des-marchandises-2.jpg" loading="lazy"
+                alt="In a snowy forest, a woman bends down towards a swaddled baby lying in the dry grass.">
+            <img width="2560" height="1384" src="/img/projects/lppm/la-plus-precieuse-des-marchandises-3.jpg" loading="lazy"
+                alt="In the golden evening light, a man crouching by a wooden hut holds a baby in his arms, a dog lying at his feet.">
+            <img width="2560" height="1384" src="/img/projects/lppm/la-plus-precieuse-des-marchandises-4.jpg" loading="lazy"
+                alt="In dark, snowy woodland, a man in a coat and fur hat crouches next to a young child in a red scarf.">
+            <img width="2560" height="1384" class="is-wide" src="/img/projects/lppm/la-plus-precieuse-des-marchandises-5.jpg" loading="lazy"
+                alt="A woman carrying a baby walks alone through a snowy birch forest, streaked with the shadows of the trees.">
+        </div>
+
+        <!-- Pipeline et outils -->
+        <section class="services" aria-labelledby="pipeline-titre">
+            <div class="services-intro" data-reveal>
+                <div>
+                    <p class="eyebrow">Pipeline and tools</p>
+                    <h2 id="pipeline-titre">Making the artists' daily work easier</h2>
+                </div>
+                <p class="mb-0" style="color: var(--muted)">My first role: setting up the entire pipeline and toolset. I then supervised the film's 3D, making sure processes were followed and helping artists solve their technical problems.</p>
+            </div>
+            <div class="service-detail service-detail--3" data-reveal-group>
+                <article>
+                    <span class="num">01</span>
+                    <h3>Kitsu pipeline</h3>
+                    <p>A production pipeline built around Kitsu, the production tracking software, and its Zou API.</p>
+                </article>
+                <article>
+                    <span class="num">02</span>
+                    <h3>One-click publishing</h3>
+                    <p>An in-house launcher to fetch and publish work files. In a single step: upload to the servers, comment, status and preview on Kitsu. No more <em>publish</em> errors.</p>
+                </article>
+                <article>
+                    <span class="num">03</span>
+                    <h3>TVPaint – Blender bridge</h3>
+                    <p>With <a href="https://www.rashid.fr/">Rashid Ghassempouri</a>: key animation made in TVPaint comes into Blender for assistant animation, with its layers and keyframes.</p>
+                </article>
+                <article>
+                    <span class="num">04</span>
+                    <h3>Grease Pencil add-ons</h3>
+                    <p>Many small tools to remove friction from the Grease Pencil workflow and boost productivity.</p>
+                </article>
+                <article>
+                    <span class="num">05</span>
+                    <h3>Editorial tracking</h3>
+                    <p>The editor automatically receives the list of modified files, to bring them into the edit when needed.</p>
+                </article>
+                <article>
+                    <span class="num">06</span>
+                    <h3>Multi-site sync</h3>
+                    <p>Production was spread across several studios: a tool automatically gathers every dependency of a compositing shot (animation, colour, backgrounds).</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Focus : le train procédural -->
+        <section class="project-feature" aria-labelledby="train-titre">
+            <div class="project-feature-text" data-reveal-group>
+                <p class="eyebrow">Focus</p>
+                <h2 id="train-titre">A procedural train in Geometry Nodes</h2>
+                <p>The train appears in many shots, and its look changes with what the director wants to convey: sometimes imposing, sometimes animal-like. Number of wagons, size, height, spacing: everything had to stay adjustable shot by shot.</p>
+                <p>Geometry Nodes was the obvious choice, and it solved another problem along the way: with a classic armature-based rig, performance collapsed as soon as the wagons multiplied. Handling constraints and motion directly in the nodes kept the scene responsive.</p>
+            </div>
+            <figure class="project-feature-media" data-reveal>
+                <img width="584" height="1038" src="/img/projects/lppm/train_side.JPG" loading="lazy" alt="The film's procedural train seen from the side in Blender">
+            </figure>
+        </section>
+
+        <div class="project-media" data-reveal-group>
+            <video src="/videos/lppm_train.mp4" autoplay muted loop playsinline preload="metadata"
+                aria-label="Demo of the procedural train: wagons, spacing and motion driven by Geometry Nodes"></video>
+            <img width="1906" height="932" src="/img/projects/lppm/train_nodes.JPG" loading="lazy"
+                alt="The Geometry Nodes tree in Blender that drives the train: wagon spacing, train length, rail following.">
+        </div>
+
+        <!-- Projet suivant -->
+        <nav class="next-project" aria-label="Next project">
+            <a class="case" href="/en/work/tudor.html">
+                <img width="1920" height="1080" src="/img/projects/tudor.jpg" alt="" loading="lazy">
+                <span class="case-caption">
+                    <span class="eyebrow">Next project</span>
+                    <strong>Tudor — Heritage Ranger</strong>
+                </span>
+                <span class="case-more" aria-hidden="true">View project →</span>
+            </a>
+        </nav>
+    </main>
+{% endblock %}
